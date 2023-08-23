@@ -15,4 +15,14 @@
 | [Chinese Text in the Wild](https://ctwdataset.github.io/) | 包括30000 多张街景图像的100万个汉字，覆盖3850个常用字 | 印刷 | 文本检测/识别 | Zh |
 | [IIIT-AR-13K](http://cvit.iiit.ac.in/usodi/iiitar13k.php) | 13k个带注释的页面图像，覆盖表格、图形、图像、徽标、签名等5种类型 | 印刷 | 版面分析/关键信息提取 | En |
 | [MIDV-2019](ftp://smartengines.com/midv-500/extra/midv-2019/) | 拓展MIDV-500数据量40%，高分辨率移动摄像机拍摄的短视频，包括50种500张身份证件 | 印刷 | 文本检测/识别 | En |
-| [SSIG-SegPlate](http://smartsenselab.dcc.ufmg.br/en/dataset/sense-segplate/) | 101辆路面车辆照片，每辆车平均有19.80个图像帧 | 印刷 | 车牌文本分割 | En 
+| [SSIG-SegPlate](http://smartsenselab.dcc.ufmg.br/en/dataset/sense-segplate/) | 101辆路面车辆照片，每辆车平均有19.80个图像帧 | 印刷 | 车牌文本分割 | En |
+| [RodoSol-ALPR](https://github.com/raysonlaroca/rodosol-alpr-dataset/) | 巴西圣埃斯皮里图州高速公路采集的20000张图像，包括汽车、摩托车、公共汽车、卡车车牌 | 印刷 | 车牌文本检测/识别 | En |
+| [BanglaLekha-Isolated](https://data.mendeley.com/datasets/hf6sf8zrkc/2) | 166105张手写字符图像, 包含 50 个孟加拉语基本字符、10 个孟加拉数字和 24 个选定复合字符的样本 | 手写 | 字符分类 | Bangla |
+| [ChineseLP](https://ieeexplore.ieee.org/abstract/document/6200342) | 411张中国车牌图像 | 印刷 | 车牌文本检测/识别 | Zh |
+| [FSNS](https://paperswithcode.com/dataset/fsns-test) | 阿拉伯语手写数据集 | 手写 | 字符分类 | Arab |
+| [Newspaper Navigator](https://github.com/LibraryOfCongress/newspaper-navigator) | 从《美国编年史》中的 16 万页历史报纸中提取标题、照片、插图、地图、漫画、卡通和广告 | 印刷 | 版面分析/文本检测/识别 | En |
+| [Twitter100k](https://github.com/huyt16/Twitter100k) | 100万个从Twitter随机抓取的图像文本对，用于弱监督学习 | 印刷 | | En |
+| Flickr30k | | | | |
+| Wikipedia_feature | | | | |
+| [DDI-100](https://github.com/machine-intelligence-laboratory/DDI-100) | 扭曲的文档图像数据集, 包含 99870 个文档图像以及文本蒙版、图章掩码、文本和字符位置，由6658个文档数据增强得到 | 印刷 | 版面分析 | En |
+
