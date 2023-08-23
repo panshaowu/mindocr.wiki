@@ -5,8 +5,8 @@
 | [ICDAR 2003](http://www.imglab.org/db/index.html) | 507张自然场景图像（包括258张训练图像和249张测试图像）。图像在字符级别进行注释。可以从图像中裁剪字符和单词。| 印刷 | 检测/识别 | En | Y |
 | [ST-VQA](https://rrc.cvc.uab.es/?ch=11) (Scene Text Visual Question Answering)| 大约4%的图像中有文字 | | | | 注册后下载 |
 | [TextCaps](https://textvqa.org/textcaps) | 145k 图像的 28k 字幕，数据集要求模型识别文本，将其与其视觉上下文相关联，阅读理解生成有关标题 | 印刷 | 检测/识别(需要自动化标注)/NLP推理生成 | En | Y |
-| [SciTSR](https://github.com/Academic-Hammer/SciTSR) | PDF格式的15000个表格，包含从LaTeX源文件中提取的结构标签 | 印刷 | 表单理解 | En |
-| [DocBank](https://github.com/doc-analysis/DocBank) | 500K 文档页面，基于arXiv的LaTeX源码构建，其中包含用于文档布局分析的细粒度Token级注释 | 印刷 | 版面分析/关键信息提取 | En |
+| [SciTSR](https://github.com/Academic-Hammer/SciTSR) | PDF格式的15000个表格，包含从LaTeX源文件中提取的结构标签 | 印刷 | 表单理解 | En | Y |
+| [DocBank](https://github.com/doc-analysis/DocBank) | 500K 文档页面，基于arXiv的LaTeX源码构建，其中包含用于文档布局分析的细粒度Token级注释 | 印刷 | 版面分析/关键信息提取 | En | Y |
 | [TextOCR](https://textvqa.org/textocr) | 用于对**任意形状**的场景文本进行文本识别基准测试，包含来自TextVQA的28134张自然图像，903069个带注释的场景文本单词 | 印刷 | 检测/识别 | En |
 | [UFPR-ALPR](https://web.inf.ufpr.br/vri/databases/ufpr-alpr/) | 来自150台机动车的4000张包含30000个车牌字符的高清照片 | 印刷 | 车牌检测/识别 | En |
 | [im2latex-100k](https://zenodo.org/record/56198#.YJjuCGZKgox) | 总共 ~100k 个公式和图像，为OpenAI image-2-latex系统构建，公式从arXiv的LaTeX中解析 | 印刷 | 公式识别 | En |
