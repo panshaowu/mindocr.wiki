@@ -19,10 +19,13 @@
 | [RodoSol-ALPR](https://github.com/raysonlaroca/rodosol-alpr-dataset/) | 巴西圣埃斯皮里图州高速公路采集的20000张图像，包括汽车、摩托车、公共汽车、卡车车牌 | 印刷 | 车牌文本检测/识别 | En | 邮件申请下载，仅作学术用途 |
 | [BanglaLekha-Isolated](https://data.mendeley.com/datasets/hf6sf8zrkc/2) | 166105张手写字符图像, 包含 50 个孟加拉语基本字符、10 个孟加拉数字和 24 个选定复合字符的样本 | 手写 | 字符分类 | Bangla | Y |
 | [ChineseLP](https://ieeexplore.ieee.org/abstract/document/6200342) | 411张中国车牌图像 | 印刷 | 车牌文本检测/识别 | Zh | 链接失效 |
-| [FSNS](https://paperswithcode.com/dataset/fsns-test) | 阿拉伯语手写数据集 | 手写 | 字符分类 | Arab |
-| [Newspaper Navigator](https://github.com/LibraryOfCongress/newspaper-navigator) | 从《美国编年史》中的 16 万页历史报纸中提取标题、照片、插图、地图、漫画、卡通和广告 | 印刷 | 版面分析/文本检测/识别 | En |
-| [Twitter100k](https://github.com/huyt16/Twitter100k) | 100万个从Twitter随机抓取的图像文本对，用于弱监督学习 | 印刷 | | En |
+| [FSNS](https://paperswithcode.com/dataset/fsns-test) | 阿拉伯语手写数据集 | 手写 | 字符分类 | Arab | 链接失效 |
+| [Newspaper Navigator](https://github.com/LibraryOfCongress/newspaper-navigator) | 从《美国编年史》中的 16 万页历史报纸中提取标题、照片、插图、地图、漫画、卡通和广告 | 印刷 | 版面分析/文本检测/识别 | En | Y |
+| [Twitter100k](https://github.com/huyt16/Twitter100k) | 100万个从Twitter随机抓取的图像文本对，用于弱监督学习 | 印刷 | | En | Y |
 | Flickr30k | | | | |
 | Wikipedia_feature | | | | |
-| [DDI-100](https://github.com/machine-intelligence-laboratory/DDI-100) | 扭曲的文档图像数据集, 包含 99870 个文档图像以及文本蒙版、图章掩码、文本和字符位置，由6658个文档数据增强得到 | 印刷 | 版面分析 | En |
-
+| [DDI-100](https://github.com/machine-intelligence-laboratory/DDI-100) | 扭曲的文档图像数据集, 包含 99870 个文档图像以及文本蒙版、图章掩码、文本和字符位置，由6658个文档数据增强得到 | 印刷 | 版面分析 | En | Y |
+| COCO-Text |
+| Vizwiz|
+| ICDAR2015 |
+| |
