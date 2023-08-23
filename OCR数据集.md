@@ -14,9 +14,9 @@
 | [MLe2e](https://github.com/lluisgomez/script_identification) | 711个场景图像，涵盖拉丁语、中文、卡纳达语和韩文 | 印刷 | 文本检测/脚本识别/文本识别 | Latin/Zh/Kannada/Hangul | Y |
 | [Chinese Text in the Wild](https://ctwdataset.github.io/) | 包括30000 多张街景图像的100万个汉字，覆盖3850个常用字 | 印刷 | 文本检测/识别 | Zh | 注册后下载 |
 | [IIIT-AR-13K](http://cvit.iiit.ac.in/usodi/iiitar13k.php) | 13k个带注释的页面图像，覆盖表格、图形、图像、徽标、签名等5种类型 | 印刷 | 版面分析/关键信息提取 | En | Y |
-| [MIDV-2019](ftp://smartengines.com/midv-500/extra/midv-2019/) | 拓展MIDV-500数据量40%，高分辨率移动摄像机拍摄的短视频，包括50种500张身份证件 | 印刷 | 文本检测/识别 | En |
-| [SSIG-SegPlate](http://smartsenselab.dcc.ufmg.br/en/dataset/sense-segplate/) | 101辆路面车辆照片，每辆车平均有19.80个图像帧 | 印刷 | 车牌文本分割 | En |
-| [RodoSol-ALPR](https://github.com/raysonlaroca/rodosol-alpr-dataset/) | 巴西圣埃斯皮里图州高速公路采集的20000张图像，包括汽车、摩托车、公共汽车、卡车车牌 | 印刷 | 车牌文本检测/识别 | En |
+| [MIDV-2019](ftp://smartengines.com/midv-500/extra/midv-2019/) | 拓展MIDV-500数据量40%，高分辨率移动摄像机拍摄的短视频，包括50种500张身份证件 | 印刷 | 文本检测/识别 | En | Y |
+| [SSIG-SegPlate](http://smartsenselab.dcc.ufmg.br/en/dataset/sense-segplate/) | 101辆路面车辆照片，每辆车平均有19.80个图像帧 | 印刷 | 车牌文本分割 | En | N, 网站失效 |
+| [RodoSol-ALPR](https://github.com/raysonlaroca/rodosol-alpr-dataset/) | 巴西圣埃斯皮里图州高速公路采集的20000张图像，包括汽车、摩托车、公共汽车、卡车车牌 | 印刷 | 车牌文本检测/识别 | En | 邮件申请下载，仅作学术用途 |
 | [BanglaLekha-Isolated](https://data.mendeley.com/datasets/hf6sf8zrkc/2) | 166105张手写字符图像, 包含 50 个孟加拉语基本字符、10 个孟加拉数字和 24 个选定复合字符的样本 | 手写 | 字符分类 | Bangla |
 | [ChineseLP](https://ieeexplore.ieee.org/abstract/document/6200342) | 411张中国车牌图像 | 印刷 | 车牌文本检测/识别 | Zh |
 | [FSNS](https://paperswithcode.com/dataset/fsns-test) | 阿拉伯语手写数据集 | 手写 | 字符分类 | Arab |
