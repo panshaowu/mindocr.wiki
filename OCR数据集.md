@@ -1,10 +1,10 @@
-| Dataset      | Size        | Character Type | Task        | Language    |
-| ------------ | ----------- | -------------- | ----------- | ----------- |
-| [IAM](https://fki.tic.heia-fr.ch/databases/iam-handwriting-database) (IAM Handwriting) | 13353 张由657位作者创建的手写文本行图像，单词、句子、文本等不同级别的标记 | 手写 | 检测/识别 | En |
-| [FUNSD](https://guillaumejaume.github.io/FUNSD/) (Form Understanding in Noisy Scanned Documents) | 199个真实的、完全注释的扫描表单。文档嘈杂，外观差异很大 | 印刷 & 手写 | 检测/识别/表单理解 | En |
-| [ICDAR 2003](http://www.imglab.org/db/index.html) | 507张自然场景图像（包括258张训练图像和249张测试图像）。图像在字符级别进行注释。可以从图像中裁剪字符和单词。| 印刷 | 检测/识别 | En |
-| [ST-VQA](https://rrc.cvc.uab.es/?ch=11) (Scene Text Visual Question Answering)| | | | |
-| [TextCaps](https://textvqa.org/textcaps) | 145k 图像的 28k 字幕，数据集要求模型识别文本，将其与其视觉上下文相关联，阅读理解生成有关标题 | 印刷 | 检测/识别(需要自动化标注)/NLP推理生成 | En |
+| Dataset      | Size        | Character Type | Task        | Language    | Free |
+| ------------ | ----------- | -------------- | ----------- | ----------- | ---- |
+| [IAM](https://fki.tic.heia-fr.ch/databases/iam-handwriting-database) (IAM Handwriting) | 13353 张由657位作者创建的手写文本行图像，单词、句子、文本等不同级别的标记 | 手写 | 检测/识别 | En | 注册后下载 |
+| [FUNSD](https://guillaumejaume.github.io/FUNSD/) (Form Understanding in Noisy Scanned Documents) | 199个真实的、完全注释的扫描表单。文档嘈杂，外观差异很大 | 印刷 & 手写 | 检测/识别/表单理解 | En | Y |
+| [ICDAR 2003](http://www.imglab.org/db/index.html) | 507张自然场景图像（包括258张训练图像和249张测试图像）。图像在字符级别进行注释。可以从图像中裁剪字符和单词。| 印刷 | 检测/识别 | En | Y |
+| [ST-VQA](https://rrc.cvc.uab.es/?ch=11) (Scene Text Visual Question Answering)| 大约4%的图像中有文字 | | | | 注册后下载 |
+| [TextCaps](https://textvqa.org/textcaps) | 145k 图像的 28k 字幕，数据集要求模型识别文本，将其与其视觉上下文相关联，阅读理解生成有关标题 | 印刷 | 检测/识别(需要自动化标注)/NLP推理生成 | En | Y |
 | [SciTSR](https://github.com/Academic-Hammer/SciTSR) | PDF格式的15000个表格，包含从LaTeX源文件中提取的结构标签 | 印刷 | 表单理解 | En |
 | [DocBank](https://github.com/doc-analysis/DocBank) | 500K 文档页面，基于arXiv的LaTeX源码构建，其中包含用于文档布局分析的细粒度Token级注释 | 印刷 | 版面分析/关键信息提取 | En |
 | [TextOCR](https://textvqa.org/textocr) | 用于对**任意形状**的场景文本进行文本识别基准测试，包含来自TextVQA的28134张自然图像，903069个带注释的场景文本单词 | 印刷 | 检测/识别 | En |
