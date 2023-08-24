@@ -1,3 +1,4 @@
+# OCR引擎
 | Dataset      | Size        | Character Type | Task        | Language    | Free |
 | ------------ | ----------- | -------------- | ----------- | ----------- | ---- |
 | [IAM](https://fki.tic.heia-fr.ch/databases/iam-handwriting-database) (IAM Handwriting) | 13353 张由657位作者创建的手写文本行图像，单词、句子、文本等不同级别的标记 | 手写 | 检测/识别 | En | 注册后下载 |
@@ -8,7 +9,7 @@
 | [SciTSR](https://github.com/Academic-Hammer/SciTSR) | PDF格式的15000个表格，包含从LaTeX源文件中提取的结构标签 | 印刷 | 表单理解 | En | Y |
 | [DocBank](https://github.com/doc-analysis/DocBank) | 500K 文档页面，基于arXiv的LaTeX源码构建，其中包含用于文档布局分析的细粒度Token级注释 | 印刷 | 版面分析/关键信息提取 | En | Y |
 | [TextOCR](https://textvqa.org/textocr) | 用于对**任意形状**的场景文本进行文本识别基准测试，包含来自TextVQA的28134张自然图像，903069个带注释的场景文本单词 | 印刷 | 检测/识别 | En | Y |
-| [UFPR-ALPR](https://web.inf.ufpr.br/vri/databases/ufpr-alpr/) | 来自150台机动车的4000张包含30000个车牌字符的高清照片 | 印刷 | 车牌检测/识别 | En | 邮件申请下载,仅学术用途 |
+| [UFPR-ALPR](https://web.inf.ufpr.br/vri/databases/ufpr-alpr/) | 来自150台机动车的4000张包含30000个车牌字符的高清照片 | 印刷 | 车牌检测/识别 | En | 邮件申请下载, 仅学术用途 |
 | [im2latex-100k](https://zenodo.org/record/56198#.YJjuCGZKgox) | 总共 ~100k 个公式和图像，为OpenAI image-2-latex系统构建，公式从arXiv的LaTeX中解析 | 印刷 | 公式识别 | En | Y |
 | [Kannada-MNIST](https://github.com/vinayprabhu/Kannada_MNIST) | Kannada语的标准MNIST数据集替代品 | 手写 | 字符分类 | Kannada | N, Kaggle竞赛 |
 | [MLe2e](https://github.com/lluisgomez/script_identification) | 711个场景图像，涵盖拉丁语、中文、卡纳达语和韩文 | 印刷 | 文本检测/脚本识别/文本识别 | Latin/Zh/Kannada/Hangul | Y |
@@ -27,7 +28,6 @@
 | [DDI-100](https://github.com/machine-intelligence-laboratory/DDI-100) | 扭曲的文档图像数据集, 包含 99870 个文档图像以及文本蒙版、图章掩码、文本和字符位置，由6658个文档数据增强得到 | 印刷 | 版面分析 | En | Y |
 | [COCO-Text](https://vision.cornell.edu/se3/coco-text-2/) | 63686 images, 145,859 text instances, 3 fine-grained text attributes. | 印刷&手写 | 文本检测/识别 | En | Y |
 | [Vizwiz](https://vizwiz.org/tasks-and-datasets/vqa/) | 20523 个训练图像/问题对,205230 个训练答案/答案置信对 | | VQA | En | Y |
-| Chinese Scene Dataset | 509,164, 63,645 and 63,646 training, validation, and test images | 印刷 | 文本检测/识别 | Zh | Y |
 | MJSynth (MJ) |  |  |  | En | Y |
 | SynthText (ST) |  |  |  | En | Y |
 | Street View Text (SVT) | 647 testing images cropped form Google Street View |  |  | En | Y |
@@ -37,7 +37,19 @@
 | CUTE80 (CUTE) | for curved text recognition. 288 testing images are cropped from full images |  |  | En | Y |
 | ICDAR2003(IC03) |  |  |  | En | Y |
 | MSRA-TD500 |  |  |  | En | Y |
-| SCUT-CTW1500 |  |  |  | En | Y |
-| Total-Text |  |  |  | En | Y |
-| OpenDataset |  |  |  | En | Y |
-| MLT2017 |  |  |  | En | Y |
+| SCUT-CTW1500 | 1255+300图像 | 印刷 | 文本检测/识别 | En | Y |
+| [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) |  |  |  | En | Y |
+| [MLT2017](https://rrc.cvc.uab.es/?ch=8&com=downloads) | 10000 张图像文件以及每张图片中文字的位置信息及相关文字注释。该数据集共包括 10 种主要语言 | 印刷 | 文本检测/识别 | 多语言/En | 注册后下载 |
+| [Chinese Scene Dataset/benchmarking-chinese-text-recognition](https://github.com/FudanVI/benchmarking-chinese-text-recognition)| 509,164, 63,645 and 63,646 training, validation, and test images. 包括ICDAR2017, ICDAR2019, ICPR2018, SCUT-HCCDoc, CTW 等多个数据集. | 印刷&手写 | 文本检测/识别 | Zh | Y |
+| [CASIA-HWDB2.x](http://www.nlpr.ia.ac.cn/databases/handwriting/Download.html) | 中科院自动化研究所-手写中文数据集，以及由中科院手写数据和网上开源数据合并组合的[数据集](https://aistudio.baidu.com/aistudio/datasetdetail/102884/0), 包含在线和离线两类手写数据，`HWDB1.0~1.2`总共有3895135个手写单字样本，分属7356类（7185个汉字和171个英文字母、数字、符号） | 手写 | 文本检测/识别 | Zh |
+| [NIST手写单字数据集](https://www.nist.gov/srd/nist-special-database-19) |  NIST19数据集适用于手写文档和字符识别的模型训练，从3600位作者的手写样本表格中提取得到，总共包含81万张字符图片 | 手写 | 文本检测/识别 | En |
+| [DTRB](https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-traininig-and-evaluation-from-here) |
+
+# 版面识别
+| dataset                                                      | 简介                                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [cTDaR2019_cTDaR](https://cndplab-founder.github.io/cTDaR2019/) | 用于表格检测(TRACKA)和表格识别(TRACKB)。图片类型包含历史数据集(以cTDaR_t0开头，如cTDaR_t00872.jpg)和现代数据集(以cTDaR_t1开头，cTDaR_t10482.jpg)。 |
+| [IIIT-AR-13K](http://cvit.iiit.ac.in/usodi/iiitar13k.php)    | 手动注释公开的年度报告中的图形或页面而构建的数据集，包含5类：table, figure, natural image, logo, and signature |
+| [CDLA](https://github.com/buptlihang/CDLA)                   | 中文文档版面分析数据集，面向中文文献类（论文）场景，包含10类：Text、Title、Figure、Figure caption、Table、Table caption、Header、Footer、Reference、Equation |
+| [TableBank](https://github.com/doc-analysis/TableBank)       | 用于表格检测和识别大型数据集，包含Word和Latex2种文档格式     |
+| [DocBank](https://github.com/doc-analysis/DocBank)           | 使用弱监督方法构建的大规模数据集(500K文档页面)，用于文档布局分析，包含12类：Author、Caption、Date、Equation、Figure、Footer、List、Paragraph、Reference、Section、Table、Title |
