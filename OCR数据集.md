@@ -28,12 +28,12 @@
 | [MJSynth (MJ)](http://www.robots.ox.ac.uk/~vgg/data/text/) | 9 million images covering 90k English words, 10GiB |  |  | En | Y |
 | [SynthText (ST)](http://www.robots.ox.ac.uk/~vgg/data/scenetext/) | 已集成 |  |  | En | Y |
 | [Street View Text (SVT)](http://www.iapr-tc11.org/mediawiki/index.php/The_Street_View_Text_Dataset) | 647 testing images cropped form Google Street View, 已集成 |  |  | En | Y |
-| IIIT5K-Words (IIIT) | collected from the website and contains 3000 testing images |  |  | En | Y |
+| [IIIT5K-Words (IIIT)](https://cvit.iiit.ac.in/research/projects/cvit-projects/the-iiit-5k-word-dataset) | 从谷歌图片搜索中收集的。使用广告牌、招牌、门牌、门牌、电影海报等查询词来收集图像。该数据集包含来自场景文本和原生数字图像的 5000 个裁剪单词图像。 | 印刷 | 文本识别 | En | Y |
 | [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads) | 1000个训练图像,500个测试图像 | 印刷 | 文本检测/识别,已集成 | En | Y |
 | [ICDAR2019-ArT](https://rrc.cvc.uab.es/?ch=14&com=downloads) | 已集成 |
 | [LSVT](https://rrc.cvc.uab.es/?ch=16&com=downloads) | 已集成 |
-| Street View Text-Perspective (SVTP) |  639 test images in this set and many of them are perspectively disorted |  |  | En | Y |
-| CUTE80 (CUTE) | for curved text recognition. 288 testing images are cropped from full images |  |  | En | Y |
+| [Street View Text-Perspective (SVTP)](https://pan.baidu.com/s/1PBJf-BtFa7mLkltIfTXPhQ) |  639 test images in this set and many of them are perspectively disorted |  |  | En | Y |
+| [CUTE80 (CUTE)](http://cs-chan.com/downloads_CUTE80_dataset.html#:~:text=CUTE80%20is%20necessary%20in%20order%20to%20show%20the,a%20digital%20camera%20or%20retrieved%20from%20the%20Internet.) | for curved text recognition. 288 testing images are cropped from full images |  |  | En | Y |
 | [ICDAR 2003](http://www.imglab.org/db/index.html) | 507张自然场景图像（包括258张训练图像和249张测试图像）。图像在字符级别进行注释。可以从图像中裁剪字符和单词。| 印刷 | 检测/识别 | En | Y |
 | [MSRA-TD500](http://www.iapr-tc11.org/mediawiki/index.php/MSRA_Text_Detection_500_Database_(MSRA-TD500)) | 已集成 |  |  | En | Y |
 | [SCUT-CTW1500](https://github.com/Yuliang-Liu/Curve-Text-Detector) | 1255+300图像，已集成 | 印刷 | 文本检测/识别 | En | Y |
