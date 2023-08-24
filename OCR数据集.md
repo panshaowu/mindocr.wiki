@@ -3,7 +3,6 @@
 | ------------ | ----------- | -------------- | ----------- | ----------- | ---- |
 | [IAM](https://fki.tic.heia-fr.ch/databases/iam-handwriting-database) (IAM Handwriting) | 13353 张由657位作者创建的手写文本行图像，单词、句子、文本等不同级别的标记 | 手写 | 检测/识别 | En | 注册后下载 |
 | [FUNSD](https://guillaumejaume.github.io/FUNSD/) (Form Understanding in Noisy Scanned Documents) | 199个真实的、完全注释的扫描表单。文档嘈杂，外观差异很大 | 印刷 & 手写 | 检测/识别/表单理解 | En | Y |
-| [ICDAR 2003](http://www.imglab.org/db/index.html) | 507张自然场景图像（包括258张训练图像和249张测试图像）。图像在字符级别进行注释。可以从图像中裁剪字符和单词。| 印刷 | 检测/识别 | En | Y |
 | [ST-VQA](https://rrc.cvc.uab.es/?ch=11) (Scene Text Visual Question Answering)| 大约4%的图像中有文字 | | | | 注册后下载 |
 | [TextCaps](https://textvqa.org/textcaps) | 145k 图像的 28k 字幕，数据集要求模型识别文本，将其与其视觉上下文相关联，阅读理解生成有关标题 | 印刷 | 检测/识别(需要自动化标注)/NLP推理生成 | En | Y |
 | [SciTSR](https://github.com/Academic-Hammer/SciTSR) | PDF格式的15000个表格，包含从LaTeX源文件中提取的结构标签 | 印刷 | 表单理解 | En | Y |
@@ -35,13 +34,13 @@
 | [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads) | 1000个训练图像,500个测试图像 | 印刷 | 文本检测/识别 | En | Y |
 | Street View Text-Perspective (SVTP) |  639 test images in this set and many of them are perspectively disorted |  |  | En | Y |
 | CUTE80 (CUTE) | for curved text recognition. 288 testing images are cropped from full images |  |  | En | Y |
-| ICDAR2003(IC03) |  |  |  | En | Y |
+| [ICDAR 2003](http://www.imglab.org/db/index.html) | 507张自然场景图像（包括258张训练图像和249张测试图像）。图像在字符级别进行注释。可以从图像中裁剪字符和单词。| 印刷 | 检测/识别 | En | Y |
 | MSRA-TD500 |  |  |  | En | Y |
 | SCUT-CTW1500 | 1255+300图像 | 印刷 | 文本检测/识别 | En | Y |
 | [Total-Text](https://github.com/cs-chan/Total-Text-Dataset/tree/master/Dataset) |  |  |  | En | Y |
 | [MLT2017](https://rrc.cvc.uab.es/?ch=8&com=downloads) | 10000 张图像文件以及每张图片中文字的位置信息及相关文字注释。该数据集共包括 10 种主要语言 | 印刷 | 文本检测/识别 | 多语言/En | 注册后下载 |
 | [Chinese Scene Dataset/benchmarking-chinese-text-recognition](https://github.com/FudanVI/benchmarking-chinese-text-recognition)| 509,164, 63,645 and 63,646 training, validation, and test images. 包括ICDAR2017, ICDAR2019, ICPR2018, SCUT-HCCDoc, CTW 等多个数据集. | 印刷&手写 | 文本检测/识别 | Zh | Y |
-| [CASIA-HWDB2.x](http://www.nlpr.ia.ac.cn/databases/handwriting/Download.html) | 中科院自动化研究所-手写中文数据集，以及由中科院手写数据和网上开源数据合并组合的[数据集](https://aistudio.baidu.com/aistudio/datasetdetail/102884/0), 包含在线和离线两类手写数据，`HWDB1.0~1.2`总共有3895135个手写单字样本，分属7356类（7185个汉字和171个英文字母、数字、符号） | 手写 | 文本检测/识别 | Zh |
+| [CASIA-HWDB2.x](http://www.nlpr.ia.ac.cn/databases/handwriting/Download.html) | 中科院自动化研究所-手写中文数据集，以及由中科院手写数据和网上开源数据合并组合的 [数据集](https://aistudio.baidu.com/aistudio/datasetdetail/102884/0), 包含在线和离线两类手写数据，`HWDB1.0~1.2`总共有3895135个手写单字样本，分属7356类（7185个汉字和171个英文字母、数字、符号） | 手写 | 文本检测/识别 | Zh |
 | [NIST手写单字数据集](https://www.nist.gov/srd/nist-special-database-19) |  NIST19数据集适用于手写文档和字符识别的模型训练，从3600位作者的手写样本表格中提取得到，总共包含81万张字符图片 | 手写 | 文本检测/识别 | En |
 | [DTRB](https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-traininig-and-evaluation-from-here) |
 
