@@ -27,9 +27,17 @@
 | [DDI-100](https://github.com/machine-intelligence-laboratory/DDI-100) | 扭曲的文档图像数据集, 包含 99870 个文档图像以及文本蒙版、图章掩码、文本和字符位置，由6658个文档数据增强得到 | 印刷 | 版面分析 | En | Y |
 | [COCO-Text](https://vision.cornell.edu/se3/coco-text-2/) | 63686 images, 145,859 text instances, 3 fine-grained text attributes. | 印刷&手写 | 文本检测/识别 | En | Y |
 | [Vizwiz](https://vizwiz.org/tasks-and-datasets/vqa/) | 20523 个训练图像/问题对,205230 个训练答案/答案置信对 | | VQA | En | Y |
-| [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads) | 1000个训练图像,500个测试图像 | 印刷 | 文本检测/识别 | En | Y |
 | Chinese Scene Dataset | 509,164, 63,645 and 63,646 training, validation, and test images | 印刷 | 文本检测/识别 | Zh | Y |
-| MJSynth (MJ) |  |  |  |  |  |
-| MJSynth (MJ) |  |  |  |  |  |
-| MJSynth (MJ) |  |  |  |  |  |
-| MJSynth (MJ) |  |  |  |  |  |
+| MJSynth (MJ) |  |  |  | En | Y |
+| SynthText (ST) |  |  |  | En | Y |
+| Street View Text (SVT) | 647 testing images cropped form Google Street View |  |  | En | Y |
+| IIIT5K-Words (IIIT) | collected from the website and contains 3000 testing images |  |  | En | Y |
+| [ICDAR2015](https://rrc.cvc.uab.es/?ch=4&com=downloads) | 1000个训练图像,500个测试图像 | 印刷 | 文本检测/识别 | En | Y |
+| Street View Text-Perspective (SVTP) |  639 test images in this set and many of them are perspectively disorted |  |  | En | Y |
+| CUTE80 (CUTE) | for curved text recognition. 288 testing images are cropped from full images |  |  | En | Y |
+| ICDAR2003(IC03) |  |  |  | En | Y |
+| MSRA-TD500 |  |  |  | En | Y |
+| SCUT-CTW1500 |  |  |  | En | Y |
+| Total-Text |  |  |  | En | Y |
+| OpenDataset |  |  |  | En | Y |
+| MLT2017 |  |  |  | En | Y |
