@@ -50,6 +50,11 @@
 | [ReCTS](https://rrc.cvc.uab.es/?ch=12&com=downloads) |  文本检测, 已集成 |
 | [SROIE](https://rrc.cvc.uab.es/?ch=13&com=downloads) |  已集成 |
 | SynText150k | Part1: 54,327 [[图像]](https://universityofadelaide.box.com/s/1jcvu6z9jojmhzojuqrwxvwxmrlw7uib)[[标注]](https://universityofadelaide.box.com/s/zc73pyzvymqkjg3vkb2ayjol7y5a4fsk), Part2: 94,723 [[图像]](https://universityofadelaide.box.com/s/ibihmhkzpc1zuh56mxyehad1dv1l73ua)[[标注]](https://universityofadelaide.box.com/s/rk55zheij8ubvwgzg7dfjbxgi27l8xld) 已集成 |
+| [CORD](https://hyper.ai/tracker/download?torrent=20797) | Consolidated Receipt Dataset for Post-OCR Parsing，是一个用于 Post-OCR 解析的收据数据集。该数据集包含数千张印度尼西亚收据（包含用于 OCR 的图像及 box/text 标注，以及用于解析的多级语义标签）| 印刷 | 文本检测/识别 | En | 可torrent下载 |
+| [USPS](https://hyper.ai/tracker/download?torrent=17072) | United States Postal Service，这是一个数字识别的数据集，数据由美国邮政署自动扫描信件获得。该数据集共包含了 9,298 个 16×16 像素的灰度样本，其中训练集包含 7,291 个，数据集包含 2,007 个, 图像均格式居中，标准化并显示多种字体。| 手写 | 文本检测/识别 | En | 可torrent下载 |
+| [Synthetic Chinese String](https://hyper.ai/tracker/download?torrent=20112) | Synthetic Chinese String 数据集是一个中文字符识别数据集，包含 360 多万张训练图片，5824 个字符。图片场景较简单，为白底黑字。| 印刷 | 文本识别 | Zh | 可torrent下载 |
+| [TextSeg](https://hyper.ai/tracker/download?torrent=20114) | 大规模文本检测及分割数据集，标注精细、用途广泛。该数据集包括六种类型的标注：word-、character-wise bounding polygons, masks 及 transcriptions。| 艺术字 | 文本检测 | En | 可torrent下载 |
+| [LSVTD](https://davar-lab.github.io/dataset/lsvtd.html) | large-scale video text dataset，包含来自 21 个自然场景的 100 个视频。该数据集涵盖了广泛的 13 个室内（如书店、商场）和 9 个室外场景，其多样性是 IC15 数据集的 3 倍以上。| 印刷字 | 文本检测/识别 | En/Zh | 邮件注册可获取 |
 
 ## Benchmark
 [DTRB](https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-traininig-and-evaluation-from-here) 
