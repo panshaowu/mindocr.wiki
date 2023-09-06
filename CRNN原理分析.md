@@ -1,3 +1,11 @@
+# 相关资源
+
+[Convolutional Recurrent Neural Network](http://arxiv.org/abs/1507.05717)
+[PyTorch实现](https://github.com/meijieru/crnn.pytorch)
+[中文CRNN](https://github.com/Sierkinhane/CRNN_Chinese_Characters_Rec)
+
+#原理介绍
+
 Convolutional Recurrent Neural Network (CRNN)主要用于端到端地对不定长的文本序列进行识别，不用先对单个文字进行切割，而是将文本识别转化为时序依赖的序列学习问题，就是基于图像的序列识别。
 
 ![CRNN](https://pic3.zhimg.com/v2-7ed5c65fe79dce49f006a9171cc1a80e_r.jpg)
