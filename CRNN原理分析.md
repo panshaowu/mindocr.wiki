@@ -1,7 +1,9 @@
 # 相关资源
 
 [Convolutional Recurrent Neural Network](http://arxiv.org/abs/1507.05717)
+
 [PyTorch实现](https://github.com/meijieru/crnn.pytorch)
+
 [中文CRNN](https://github.com/Sierkinhane/CRNN_Chinese_Characters_Rec)
 
 #原理介绍
