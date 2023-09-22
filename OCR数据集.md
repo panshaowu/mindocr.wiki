@@ -55,7 +55,7 @@
 | [Synthetic Chinese String](https://hyper.ai/tracker/download?torrent=20112) | Synthetic Chinese String 数据集是一个中文字符识别数据集，包含 360 多万张训练图片，5824 个字符。图片场景较简单，为白底黑字。| 印刷 | 文本识别 | Zh | 可torrent下载 |
 | [TextSeg](https://hyper.ai/tracker/download?torrent=20114) | 大规模文本检测及分割数据集，标注精细、用途广泛。该数据集包括六种类型的标注：word-、character-wise bounding polygons, masks 及 transcriptions。| 艺术字 | 文本检测 | En | 可torrent下载 |
 | [LSVTD](https://davar-lab.github.io/dataset/lsvtd.html) | large-scale video text dataset，包含来自 21 个自然场景的 100 个视频。该数据集涵盖了广泛的 13 个室内（如书店、商场）和 9 个室外场景，其多样性是 IC15 数据集的 3 倍以上。| 印刷字 | 文本检测/识别 | En/Zh | 邮件注册可获取 |
-
+| [HierText](https://github.com/google-research-datasets/hiertext) | HierText 是第一个具有文本分层注释的数据集 自然场景和文档。数据集包含从中选择的 11639 张图像 开放图像数据集， 提供高质量的单词 （~1.2M）、行和段落级批注。HierText 是第一个具有文本分层注释的数据集 自然场景和文档。数据集包含从中选择的 11639 张图像 开放图像数据集， 提供高质量的单词 （~1.2M）、行和段落级批注。| 印刷字 | 文本检测/识别 | En | 可获取 |
 ## Benchmark
 [DTRB](https://github.com/clovaai/deep-text-recognition-benchmark#download-lmdb-dataset-for-traininig-and-evaluation-from-here) 
 
