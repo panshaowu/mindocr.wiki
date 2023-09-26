@@ -75,6 +75,10 @@
 | [DocBank](https://github.com/doc-analysis/DocBank)           | 使用弱监督方法构建的大规模数据集(500K文档页面)，用于文档布局分析，包含12类：Author、Caption、Date、Equation、Figure、Footer、List、Paragraph、Reference、Section、Table、Title |
 
 # 可拓展数据集
+
 | dataset                                                      | 简介                                                         |
 | [Wikipedia-based Image Text (WIT) Dataset](https://github.com/google-research-datasets/wit) | 一个大型多模式多语言数据集。WIT由一组精心策划的3 760万实体丰富的图像文本示例组成，其中包括108种维基百科语言的1150万张独特的图像。需进行数据自动标注和清洗后，可用于**版面分析**。 |
 | [Flickr30k](https://shannon.cs.illinois.edu/DenotationGraph/) | 包含从Flickr收集的31 000张图片，以及人类注释者提供的5个参考句子。原本是用于图文多模态训练的数据集，自动标注和清洗后可能能用于**OCR引擎**。 |
+
+# 参考文献
+- [记录一下OCR常用的数据集](https://bbs.huaweicloud.com/blogs/318215)
