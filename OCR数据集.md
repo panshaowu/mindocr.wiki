@@ -83,3 +83,4 @@
 
 # 参考文献
 - [记录一下OCR常用的数据集](https://bbs.huaweicloud.com/blogs/318215)
+- [Baidu Dataset](https://ai.baidu.com/broad/introduction?dataset=lsvt)
