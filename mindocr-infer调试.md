@@ -29,6 +29,7 @@ E1010 20:52:24.365388 41148 analysis_config.cc:121] Please use PaddlePaddle with
 
 # 205服务器配置
 ## mindspore lite配置 （推理似乎仅适配到ms2.0）
+[编译云侧MindSpore Lite](https://www.mindspore.cn/lite/docs/zh-CN/r2.1/use/cloud_infer/build.html)
 export MSLITE_ENABLE_CLOUD_INFERENCE=on
 export MSLITE_GPU_BACKEND=off
 export MSLITE_ENABLE_ACL=off
@@ -192,3 +193,22 @@ python /home/psw/git/mindocr/deploy/py_infer/infer.py \
     --det_model_name_or_config=/home/psw/git/mindocr/deploy/py_infer/src/configs/det/ppocr/ch_PP-OCRv3_det_cml.yaml \
     --res_save_dir=/home/psw/git/mindocr/inference_results \
     --vis_det_save_dir /home/psw/git/mindocr/inference_results --device CPU --show_log True
+
+# PaddleOCR推理
+[推理原理](https://gitee.com/paddlepaddle/PaddleOCR/blob/release/2.6/doc/doc_ch/algorithm_inference.md#%E6%96%87%E6%9C%AC%E6%A3%80%E6%B5%8B%E3%80%81%E6%96%B9%E5%90%91%E5%88%86%E7%B1%BB%E5%92%8C%E6%96%87%E5%AD%97%E8%AF%86%E5%88%AB%E4%B8%B2%E8%81%94%E6%8E%A8%E7%90%86)
+- save_crop_res和crop_res_save_dir 是否保存文本检测结果，以及保存到哪个路径
+- use_onnx 是否开启onnx预测
+
+## DB算法参数
+- det_limit_side_len和det_limit_type 检测的图像边长限制，检测的变成限制类型，目前支持min, max，min表示保证图像最短边不小于det_limit_side_len，max表示保证图像最长边不大于det_limit_side_len
+- use_dilation 是否对分割结果进行膨胀以获取更优检测效果
+
+# CRNN算法参数
+- rec_image_shape 识别时的图像尺寸
+- max_text_length 识别结果最大长度，在SRN中有效
+- use_space_char 是否包含空格，如果为True，则会在最后字符字典中补充空格字符
+
+# 方向检测算法参数
+- cls_image_shape 预测尺寸
+- label_list 分类的角度值，包括0°和180°
+- cls_thresh 预测阈值，模型预测结果为180度，且得分大于该阈值时，认为最终预测结果为180度，需要翻转
